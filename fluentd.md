@@ -4,7 +4,8 @@
 [fluentd JSON Parser](https://docs.fluentd.org/parser/json)  
 [fluentd Format Section](https://docs.fluentd.org/configuration/format-section)  
 [fluentd Parse Section](https://docs.fluentd.org/configuration/parse-section)  
-[fluentd json](https://docs.fluentd.org/v/0.12/formatter/json)
+[fluentd json](https://docs.fluentd.org/v/0.12/formatter/json)  
+[fluentd 정리](https://jonnung.dev/system/2018/04/06/fluentd-log-collector-part1/)  
 
 
 [ubuntu docker hub](https://hub.docker.com/_/ubuntu)  
