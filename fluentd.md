@@ -10,6 +10,8 @@
 ## remove_key_name_field 
 - `<filter>` 에서 사용하고 결과 json에서 특정 key를 지운다.
 
+## [테스트 케이스 : 필드를 가공해야하는 경우 (Filter - record_transformer)Permalink](https://jangseongwoo.github.io/fluentd/fluentd_filter_plugin_operation_check/)
+
 
 [ubuntu docker hub](https://hub.docker.com/_/ubuntu)  
 [ubuntu에 fluentd 설치](https://junho85.pe.kr/343)  
