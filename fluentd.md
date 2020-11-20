@@ -12,6 +12,9 @@
 
 ## [테스트 케이스 : 필드를 가공해야하는 경우 (Filter - record_transformer)Permalink](https://jangseongwoo.github.io/fluentd/fluentd_filter_plugin_operation_check/)
 
+##  Hence, if there are multiple filters for the same tag, they are applied in descending order. Hence, in the following example:
+(fiter 순서)[https://docs.fluentd.org/filter]
+
 
 [ubuntu docker hub](https://hub.docker.com/_/ubuntu)  
 [ubuntu에 fluentd 설치](https://junho85.pe.kr/343)  
