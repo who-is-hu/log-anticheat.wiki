@@ -8,7 +8,7 @@
 [fluentd 정리](https://jonnung.dev/system/2018/04/06/fluentd-log-collector-part1/)  
 
 ## remove_key_name_field 
-- <filter> 에서 사용하고 결과 json에서 특정 key를 지운다.
+- `<filter>` 에서 사용하고 결과 json에서 특정 key를 지운다.
 
 
 [ubuntu docker hub](https://hub.docker.com/_/ubuntu)  
