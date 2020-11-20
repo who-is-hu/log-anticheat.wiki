@@ -1,1 +1,0 @@
-[fluentd](https://github.com/who-is-hu/log-anticheat/wiki/fluentd)
